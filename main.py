@@ -27,6 +27,8 @@ LINE = (
     "promoted above me. HR is involved now."
 )
 
+# Verified by running main.py: entry.txt holds this 100-character line
+# plus one trailing newline (101 bytes), inside the bounty gate of 1..140.
 MAX_CHARS = 140
 
 

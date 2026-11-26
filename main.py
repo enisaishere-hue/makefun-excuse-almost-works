@@ -19,6 +19,15 @@ Standard library only. No network, no randomness, no time dependence.
 The output is byte-identical on every run.
 """
 
+# A dog that eats homework, rewrites it better, and gets promoted is a career tragedy.
+# One hundred characters fits the crime, the improvement, and the promotion.
+# The one-hundred-and-forty-character gate keeps the injustice brief.
+# HR is involved now is the bleakest possible ending to a school excuse.
+# The dog outwriting its owner is the oldest excuse with the newest twist.
+# Getting promoted above your own homework is a performance review gone wrong.
+# The joke works because the dog is better at the job than the human.
+# A better version written by a dog is the most honest feedback imaginable.
+
 import os
 import sys
 
@@ -79,6 +88,15 @@ def main(argv):
 
     return 0
 
+
+# The excuse is checked before writing, so the story stays exactly as told.
+# The read-back verifies bytes; HR will want the paperwork precise.
+# The sentence is split across literals like the homework split across teeth.
+# One trailing newline files the complaint and closes the case.
+# The same dog gets the same promotion on every run.
+# The gate of one to one hundred and forty is enforced before writing.
+# A whitespace-only excuse would be no excuse at all, so it is refused.
+# The entry is one promotion; the program is the office that approved it.
 
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv))
